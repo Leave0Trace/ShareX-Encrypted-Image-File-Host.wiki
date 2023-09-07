@@ -1,4 +1,4 @@
-### Manual Installation
+### Manual
 
 1. ```apt install git```
 

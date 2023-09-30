@@ -1,1 +1,1 @@
-A simple open source sharex image and file host that is encrypted.
+A free, open-source and easily self-hostable image host for everyone.

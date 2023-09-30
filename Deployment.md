@@ -16,12 +16,12 @@
 
 8. ```cd sharex```
 
+9. ```npm install```
+
+10. ```'node .'```
+
 ### Docker
 
 ```
 soon
 ```
-
-9. ```npm install```
-
-10. ```'node .'```
